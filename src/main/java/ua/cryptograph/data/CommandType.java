@@ -1,4 +1,4 @@
-package ua.cryptograph.dataHandler;
+package ua.cryptograph.data;
 
 public enum CommandType {
     ENCRYPT, DECRYPT, BRUTE_FORCE
