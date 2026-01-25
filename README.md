@@ -7,7 +7,7 @@
 
 !punched or special characters - take the path from the paw:
 
-!<ENCRYPT|DECRYPT> <file-path> <key>
+!<ENCRYPT|DECRYPT> !<file-path> !<key>
 
 
 # Result
@@ -28,6 +28,6 @@ or else
 
 # is planned
 
-BRUTE_FORCE** planned
-characters_remain** planned
+-BRUTE_FORCE** planned
+-characters_remain** planned
 
